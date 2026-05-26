@@ -3,7 +3,7 @@ name: Deploy Website
 on:
   push:
     branches:
-      -main
+      - main
     paths:
       - 'index.html'
 
@@ -27,6 +27,6 @@ jobs:
           path: .
 
 
-      -name: Deploy to Github Pages
-       uses: actions/deploy-pages@v4 
+      - name: Deploy to Github Pages
+        uses: actions/deploy-pages@v4 
 
